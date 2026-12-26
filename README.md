@@ -100,7 +100,7 @@ old finished items to a second file so the live one stays small.
 ## Install
 
 ```sh
-git clone https://github.com/jackdavisonpowell-eng/loose-ends
+git clone https://github.com/buttaball/loose-ends
 cd loose-ends
 make install            # or: install -m755 loose-ends ~/.local/bin/
 ```
